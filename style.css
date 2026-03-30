@@ -28,9 +28,13 @@ header h1 {
     padding: 15px;
     margin: 10px;
     text-align: center;
-    transition: opacity 0.3s;
+    transition: 0.3s;
 }
-
+/*hover effect step 8*/
+.product-card:hover {
+    transform: scale(1.05);/*scale*/
+    box-shadow: 2px 2px gray;
+}
 .product-card img {
     width: 150px;
 }
